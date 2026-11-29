@@ -10,7 +10,7 @@ dataset_source_status:
 metadata_available: No
 metadata_url: 
 category:
-  - Uncategorized 
+  - Climate & Environment 
 resources:
   - id: 3016
     url: https://sciop.net/datasets/marine-mammal-commission-warc-wacz

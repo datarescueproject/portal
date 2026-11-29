@@ -5,12 +5,13 @@ agency: United States Government Accountability Office (GAO)
 websites: gao.gov
 data_source: https://www.gao.gov/products/gao-26-108179
 description: 
-last_modified: 2026-02-04
+last_modified: 2026-11-28
 dataset_source_status: 
 metadata_available: No
 metadata_url: 
 category:
-  - Uncategorized 
+  - Education 
+  - Military & Veterans Affairs 
 resources:
   - id: 2986
     url: https://www.datalumos.org/datalumos/project/244892/version/V1/view
