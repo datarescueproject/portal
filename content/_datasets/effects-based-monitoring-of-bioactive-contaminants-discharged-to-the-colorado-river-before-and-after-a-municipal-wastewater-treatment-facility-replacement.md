@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Climate & Environment 
 resources:
-  - id: 10709
+  - id: 10710
     url: https://www.datalumos.org/datalumos/project/259725/version/V1/view
     format: PDF, XLSX
     status: Finished
