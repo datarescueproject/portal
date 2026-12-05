@@ -13,7 +13,7 @@ category:
   - Climate & Environment 
 resources:
   - id: 1249
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/F3A62W
+    url: https://doi.org/10.7910/DVN/F3A62W
     format: MHTML, ZIP, PDF
     status: Finished
     size: 0.005

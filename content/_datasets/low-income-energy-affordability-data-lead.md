@@ -13,7 +13,7 @@ category:
   - Energy 
 resources:
   - id: 59
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/ZDV0KN
+    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%10.7910/DVN/ZDV0KN
     format: PDF, CSV
     status: Finished
     size: 6.3

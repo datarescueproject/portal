@@ -38,7 +38,7 @@ resources:
     maintainer: EDGI
     notes: data dictionary https://eji.cdc.gov/eji_data_download.html; - map https://onemap.cdc.gov/portal/apps/sites/#/eji-explorer
   - id: 47
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/ZVKXVQ
+    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi%10.7910/DVN/ZVKXVQ
     format: CSV, XLSX, TAB, GEODATABASE
     status: Finished
     size: 0.23
