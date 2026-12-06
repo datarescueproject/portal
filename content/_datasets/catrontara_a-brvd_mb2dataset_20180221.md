@@ -1,0 +1,23 @@
+---
+title: CatronTara_A-brvd_MB2Dataset_20180221
+organization: Environmental Protection Agency
+agency: Environmental Protection Agency
+websites: pasteur.epa.gov
+data_source: https://pasteur.epa.gov/uploads/10.23719/1417030/CatronTara_A-brvd_MB2Dataset_201801005.xlsx
+description: 
+last_modified: 2026-12-05
+dataset_source_status: 
+metadata_available: No
+metadata_url: 
+category:
+  - Climate & Environment 
+resources:
+  - id: 11396
+    url: https://www.datalumos.org/datalumos/project/260248/version/V1/view
+    format: PDF, XLSX
+    status: Finished
+    size: 0.0014
+    download_date: 2026-10-28
+    maintainer: DRP, DL
+    notes: Data downloaded from https://catalog.data.gov/dataset/catrontara_a-brvd_mb2dataset_20180221
+---

@@ -1,0 +1,23 @@
+---
+title: Total and methyl mercury, moisture, and porosity in Lake Michigan surficial sediment
+organization: Environmental Protection Agency
+agency: Environmental Protection Agency
+websites: pasteur.epa.gov
+data_source: https://pasteur.epa.gov/uploads/25/Hg%20Lake%20MI%20surficial%20sediments.xlsx
+description: 
+last_modified: 2026-12-05
+dataset_source_status: 
+metadata_available: No
+metadata_url: 
+category:
+  - Climate & Environment 
+resources:
+  - id: 11819
+    url: https://www.datalumos.org/datalumos/project/261711/version/V1/view
+    format: PDF, XLSX
+    status: Finished
+    size: 0.0002
+    download_date: 2026-10-28
+    maintainer: DRP, DL
+    notes: Data downloaded from https://catalog.data.gov/dataset/total-and-methyl-mercury-moisture-and-porosity-in-lake-michigan-surficial-sediment
+---

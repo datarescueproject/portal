@@ -1,0 +1,23 @@
+---
+title: In vivo plasma concentration for lindane after 6 hour exposure in human skin
+organization: Environmental Protection Agency
+agency: Environmental Protection Agency
+websites: pasteur.epa.gov
+data_source: https://pasteur.epa.gov/uploads/313/sawyer_2016_sciencehib.xlsx
+description: 
+last_modified: 2026-12-05
+dataset_source_status: 
+metadata_available: No
+metadata_url: 
+category:
+  - Climate & Environment 
+resources:
+  - id: 11673
+    url: https://www.datalumos.org/datalumos/project/260657/version/V1/view
+    format: PDF, XLSX
+    status: Finished
+    size: 0.0002
+    download_date: 2026-10-28
+    maintainer: DRP, DL
+    notes: Data downloaded from https://catalog.data.gov/dataset/in-vivo-plasma-concentration-for-lindane-after-6-hour-exposure-in-human-skin
+---
