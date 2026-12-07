@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Agriculture 
 resources:
-  - id: 8054
+  - id: 8055
     url: https://www.datalumos.org/datalumos/project/246723/version/V1/view
     format: PDF, XLSX
     status: Finished

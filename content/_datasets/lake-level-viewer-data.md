@@ -12,8 +12,8 @@ metadata_url:
 category:
   - Climate & Environment 
 resources:
-  - id: 900
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/PNWDRB
+  - id: 901
+    url: https://doi.org/10.7910/DVN/PNWDRB
     format: TIFF, GPKG, PDF
     status: Finished
     size: 86.0

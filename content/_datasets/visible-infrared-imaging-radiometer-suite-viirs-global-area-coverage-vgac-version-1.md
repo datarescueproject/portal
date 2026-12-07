@@ -12,7 +12,7 @@ metadata_url: https://www.ncei.noaa.gov/metadata/geoportal//rest/metadata/item/g
 category:
   - Climate & Environment 
 resources:
-  - id: 1005
+  - id: 1006
     url: https://sciop.net/uploads/1bff15cad243cadd9200ae2a272fdb52f1ee201a
     format: NC
     status: Finished

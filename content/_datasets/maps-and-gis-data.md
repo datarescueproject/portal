@@ -12,7 +12,7 @@ metadata_url: https://www.boem.gov/oil-gas-energy/mapping-and-data
 category:
   - Climate & Environment 
 resources:
-  - id: 866
+  - id: 867
     url: https://sciop.net/datasets/doi-boem-oil-gas-mapping-gis-data
     format: SHAPEFILE, PDF, GEODATABASE
     status: Finished

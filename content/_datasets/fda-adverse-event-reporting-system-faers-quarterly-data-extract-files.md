@@ -13,7 +13,7 @@ category:
   - Health & Healthcare 
   - Science & Research 
 resources:
-  - id: 3091
+  - id: 3092
     url: https://sciop.net/datasets/fda-faers-quarterly-data
     format: ZIP, ASCII
     status: Finished

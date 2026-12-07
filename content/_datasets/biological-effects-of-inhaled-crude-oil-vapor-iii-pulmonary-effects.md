@@ -12,8 +12,8 @@ metadata_url:
 category:
   - Health & Healthcare 
 resources:
-  - id: 1227
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/0L9K3E
+  - id: 1228
+    url: https://doi.org/10.7910/DVN/0L9K3E
     format: PDF, TAB
     status: Finished
     size: 0.001

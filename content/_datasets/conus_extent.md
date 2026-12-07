@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Climate & Environment 
 resources:
-  - id: 10380
+  - id: 10381
     url: https://www.datalumos.org/datalumos/project/258827/version/V1/view
     format: PDF, ZIP
     status: Finished
@@ -20,7 +20,7 @@ resources:
     download_date: 2026-10-28
     maintainer: DRP, DL
     notes: Data downloaded from https://catalog.data.gov/dataset/conus_extent-bb50c
-  - id: 11919
+  - id: 11921
     url: https://www.datalumos.org/datalumos/project/259346/version/V1/view
     format: PDF, ZIP
     status: Finished

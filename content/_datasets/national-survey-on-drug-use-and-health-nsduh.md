@@ -22,8 +22,8 @@ resources:
     download_date: 2025-01-31
     maintainer: ICPSR
     notes: 
-  - id: 1245
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/AA28CJ
+  - id: 1246
+    url: https://doi.org/10.7910/DVN/AA28CJ
     format: HTML, PDF, TXT
     status: Finished
     size: 0.0

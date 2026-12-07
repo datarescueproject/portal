@@ -13,7 +13,7 @@ category:
   - Business & Economy 
   - Labor & Employment 
 resources:
-  - id: 8074
+  - id: 8075
     url: https://www.datalumos.org/datalumos/project/244667/version/V1/view
     format: XLSX
     status: Finished

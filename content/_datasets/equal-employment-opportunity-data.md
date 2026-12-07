@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Labor & Employment 
 resources:
-  - id: 8072
+  - id: 8073
     url: https://www.datalumos.org/datalumos/project/251598/version/V1/view
     format: HTML, SVG, CSS, JS, PNG
     status: Finished

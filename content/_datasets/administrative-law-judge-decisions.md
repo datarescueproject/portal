@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Labor & Employment 
 resources:
-  - id: 985
+  - id: 986
     url: https://nlrbresearch.com/NLRB/NLRB_DB?_search=type%3A+%22ALJ%22
     format: PDF
     status: Finished

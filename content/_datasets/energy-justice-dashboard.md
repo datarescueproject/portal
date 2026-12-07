@@ -13,7 +13,7 @@ category:
   - Energy 
 resources:
   - id: 166
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/MWAKOZ
+    url: https://doi.org/10.7910/DVN/MWAKOZ
     format: XLSX
     status: Finished
     size: 0.51

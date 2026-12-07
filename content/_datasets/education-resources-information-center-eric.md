@@ -20,7 +20,7 @@ resources:
     download_date: 2025-03-15
     maintainer: CCoA
     notes: The full database is downloadable as XML but this includes JSON versions of the records, too.
-  - id: 715
+  - id: 716
     url: https://web.archive.org/collection-search/files.eric.ed.gov/iskme
     format: PDF
     status: Finished
@@ -28,7 +28,7 @@ resources:
     download_date: 2025-04-05
     maintainer: EoTA, WM
     notes: 509,664 PDFs and 2,613,141 (and growing) Web Pages archived from ERIC.
-  - id: 759
+  - id: 760
     url: https://erica.datarescueproject.org
     format: PDF, JSON, HTML
     status: Finished
@@ -36,7 +36,7 @@ resources:
     download_date: 2025-02-01
     maintainer: DRP
     notes: A functional search interface for all ERIC fulltext PDFs, linked to archived copies on the WayBack Machine. The interface uses a reduced version of the database, based on a full copy extracted via the ERIC API. The interface can be easily mirrored on any web server as it is client-side only. All PDFs were archived on the WayBack Machine.
-  - id: 839
+  - id: 840
     url: https://sciop.net/datasets/eric-api-pdf
     format: PDF
     status: Finished

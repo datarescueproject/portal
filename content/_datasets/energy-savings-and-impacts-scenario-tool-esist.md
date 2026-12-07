@@ -12,8 +12,8 @@ metadata_url:
 category:
   - Climate & Environment 
 resources:
-  - id: 1273
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/OCSLGR
+  - id: 1274
+    url: https://doi.org/10.7910/DVN/OCSLGR
     format: PNG, PDF, SVG, JPEG, JS, CSS, XLSM
     status: Finished
     size: 0.0515

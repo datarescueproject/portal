@@ -12,7 +12,7 @@ metadata_url: https://www.epa.gov/chemical-data-reporting/access-chemical-data-r
 category:
   - Climate & Environment 
 resources:
-  - id: 1007
+  - id: 1008
     url: https://sciop.net/uploads/54badf9e1df6b792f039d732455e78426933196a
     format: MDB, DBF, PDF
     status: Finished
@@ -20,8 +20,8 @@ resources:
     download_date: 2025-05-15
     maintainer: DRP, SRC
     notes: Alternate torrent location https://academictorrents.com/details/54badf9e1df6b792f039d732455e78426933196a
-  - id: 1250
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/DGSBXU
+  - id: 1251
+    url: https://doi.org/10.7910/DVN/DGSBXU
     format: MHTML, ZIP, PDF
     status: Finished
     size: 0.249

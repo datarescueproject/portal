@@ -12,7 +12,7 @@ metadata_url: https://datacatalog.urban.org/dataset/climate-and-economic-justice
 category:
   - Climate & Environment 
 resources:
-  - id: 1021
+  - id: 1022
     url: https://urban-data-catalog.s3.us-east-1.amazonaws.com/drupal-root-live/2025/04/03/housing-and-communities/climate-and-economic-justice-screening-tool/data.zip
     format: ZIP
     status: Finished
@@ -20,8 +20,8 @@ resources:
     download_date: 2025-01-09
     maintainer: UI
     notes: These are census tract–level data on marginalization caused by underinvestment and pollution burden. Data include information on energy, health, housing, pollution, transportation, water and waste, and workforce development.
-  - id: 1234
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/B6ULET
+  - id: 1235
+    url: https://doi.org/10.7910/DVN/B6ULET
     format: PDF, TAB, PNG, SHP, SHX
     status: Finished
     size: 0.841

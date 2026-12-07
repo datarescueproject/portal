@@ -20,8 +20,8 @@ resources:
     download_date: 2024-08-07
     maintainer: ESRI
     notes: Sea Level Rise for the Continental United States showing areas of coastal inundation for each scenario between 2005 and 2150 (10-year intervals).
-  - id: 899
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/HW7HLM
+  - id: 900
+    url: https://doi.org/10.7910/DVN/HW7HLM
     format: TIFF, SHAPEFILE, GPKG, PDF
     status: Finished
     size: 1300.0

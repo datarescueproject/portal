@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Housing & Community Development 
 resources:
-  - id: 1325
+  - id: 1326
     url: https://purl.stanford.edu/wc590wy7435
     format: SHAPEFILE, GIS, GEODATABASE
     status: Finished

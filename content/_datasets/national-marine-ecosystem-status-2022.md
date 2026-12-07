@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Climate & Environment 
 resources:
-  - id: 687
+  - id: 688
     url: https://archive.org/details/national-marine-ecosystem-status-2022
     format: CSV
     status: Finished

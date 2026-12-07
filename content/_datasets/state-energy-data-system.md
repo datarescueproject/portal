@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Energy 
 resources:
-  - id: 1266
+  - id: 1267
     url: https://zenodo.org/records/17162945
     format: ZIP
     status: Finished

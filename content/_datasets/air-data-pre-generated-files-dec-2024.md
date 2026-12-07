@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Climate & Environment 
 resources:
-  - id: 1006
+  - id: 1007
     url: https://sciop.net/uploads/75bd916972ae78cbe59534dd88da55d11c4719f2
     format: CSV
     status: Finished

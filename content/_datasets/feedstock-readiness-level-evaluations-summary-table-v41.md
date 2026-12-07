@@ -13,7 +13,7 @@ category:
   - Agriculture 
   - Science & Research 
 resources:
-  - id: 3304
+  - id: 3305
     url: https://www.datalumos.org/datalumos/project/250333/version/V1/view
     format: CSV, HTML, JSON, XLSX
     status: Finished
@@ -21,7 +21,7 @@ resources:
     download_date: 2026-06-26
     maintainer: DRP, DL
     notes: These data cover 2018.
-  - id: 3417
+  - id: 3418
     url: https://www.datalumos.org/datalumos/project/250479/version/V1/view
     format: CSV, HTML, JSON, XLSX
     status: Finished

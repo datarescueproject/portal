@@ -22,7 +22,7 @@ resources:
     maintainer: DRP, DL
     notes: 
   - id: 193
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/JSQ8KZ
+    url: https://doi.org/10.7910/DVN/JSQ8KZ
     format: SHAPEFILE, CSV, GEODATABASE
     status: Finished
     size: 2.6

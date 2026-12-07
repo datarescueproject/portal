@@ -12,8 +12,8 @@ metadata_url:
 category:
   - Climate & Environment 
 resources:
-  - id: 1251
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/SCXRY0
+  - id: 1252
+    url: https://doi.org/10.7910/DVN/SCXRY0
     format: ZIP
     status: Finished
     size: 0.415

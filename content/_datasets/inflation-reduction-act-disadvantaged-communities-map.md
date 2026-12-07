@@ -13,7 +13,7 @@ category:
   - Climate & Environment 
 resources:
   - id: 184
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/FMKBXS
+    url: https://doi.org/10.7910/DVN/FMKBXS
     format: SHAPEFILE, ZIP, PDF, HTML
     status: Finished
     size: 1.3

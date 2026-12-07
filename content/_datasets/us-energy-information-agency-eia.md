@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Energy 
 resources:
-  - id: 1036
+  - id: 1037
     url: https://sciop.net/datasets/eia
     format: ZIP
     status: Finished

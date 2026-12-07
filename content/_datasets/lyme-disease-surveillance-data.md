@@ -12,8 +12,8 @@ metadata_url: https://web.archive.org/web/20231109215108/https://tools.niehs.nih
 category:
   - Health & Healthcare 
 resources:
-  - id: 3538
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/YGVVE4
+  - id: 3539
+    url: https://doi.org/10.7910/DVN/YGVVE4
     format: ZIP
     status: Finished
     size: 0.0419

@@ -14,7 +14,7 @@ category:
   - Infrastructure 
   - Science & Research 
 resources:
-  - id: 1059
+  - id: 1060
     url: https://www.datalumos.org/datalumos/project/227223/version/V1/view
     format: TIFF, XML
     status: Finished

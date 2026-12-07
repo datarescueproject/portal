@@ -13,7 +13,7 @@ category:
   - Transportation 
 resources:
   - id: 168
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/YWMGND&version=DRAFT
+    url: https://doi.org/10.7910/DVN/YWMGND
     format: ZIP, PDF, CSV
     status: Finished
     size: 0.36

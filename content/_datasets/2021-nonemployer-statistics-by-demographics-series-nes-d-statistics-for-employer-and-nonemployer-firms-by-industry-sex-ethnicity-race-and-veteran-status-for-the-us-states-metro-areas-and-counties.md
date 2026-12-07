@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Business & Economy 
 resources:
-  - id: 682
+  - id: 683
     url: https://www.datalumos.org/datalumos/project/223442/version/V1/view
     format: ZIP, CSV, TXT
     status: Finished

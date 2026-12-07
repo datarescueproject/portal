@@ -12,8 +12,8 @@ metadata_url:
 category:
   - Energy 
 resources:
-  - id: 841
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/NMP2U4
+  - id: 842
+    url: https://doi.org/10.7910/DVN/NMP2U4
     format: XLSX
     status: Finished
     size: 0.051

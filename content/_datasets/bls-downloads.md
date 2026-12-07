@@ -21,7 +21,7 @@ resources:
     download_date: 2025-02-01
     maintainer: DRP, DL
     notes: 
-  - id: 3298
+  - id: 3299
     url: https://sciop.net/datasets/bls-pub-labstat-time-series-full-files
     format: TSV, ASCII, TXT
     status: Finished

@@ -13,7 +13,7 @@ category:
   - Agriculture 
   - Science & Research 
 resources:
-  - id: 3504
+  - id: 3505
     url: https://www.datalumos.org/datalumos/project/250549/version/V1/view
     format: HTML, JSON, XLSX
     status: Finished

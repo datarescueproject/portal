@@ -12,7 +12,7 @@ metadata_url:
 category:
   - Infrastructure 
 resources:
-  - id: 1727
+  - id: 1728
     url: https://sciop.net/datasets/dhs-hifld-geospatial-data
     format: 
     status: Finished
