@@ -3,21 +3,21 @@ title: Aortic Ring Viability with Fatty Acid Exposures; Released LDH activity ex
 organization: Environmental Protection Agency
 agency: Environmental Protection Agency
 websites: pasteur.epa.gov
-data_source: https://pasteur.epa.gov/uploads/10.23719/1503680/Figure%201A_E%20Bass%20aortic%20ring%20ms%201mar2019.xlsx
+data_source: https://catalog.data.gov/dataset/aortic-ring-viability-with-fatty-acid-exposures-released-ldh-activity-expressed-as-of-unex
 description: 
-last_modified: 2026-12-03
+last_modified: 2026-12-21
 dataset_source_status: 
 metadata_available: No
 metadata_url: 
 category:
   - Climate & Environment 
 resources:
-  - id: 10896
-    url: https://www.datalumos.org/datalumos/project/260339/version/V1/view
-    format: PDF, XLSX
+  - id: 12495
+    url: https://www.datalumos.org/datalumos/project/260343/version/V1/view
+    format: PDF
     status: Finished
-    size: 0.0002
-    download_date: 2026-10-28
+    size: 0.0004
+    download_date: 2026-10-30
     maintainer: DRP, DL
-    notes: Data downloaded from https://catalog.data.gov/dataset/aortic-ring-viability-with-fatty-acid-exposures-released-ldh-activity-expressed-as-of-unex-f5739
+    notes: Files included in project https://pasteur.epa.gov/uploads/10.23719/1503438/Figure%201A_E%20Bass%20aortic%20ring%20ms%201mar2019.pdf, https://pasteur.epa.gov/uploads/10.23719/1503438/Table%201%20Bass%20aortic%20rings%20%20ms%201mar2019.pdf
 ---
