@@ -13,7 +13,7 @@ category:
   - Health & Healthcare 
 resources:
   - id: 4055
-    url: https://www.datalumos.org/datalumos/project/248626/version/V1/view?path=/datalumos/248626/fcrversions/V1
+    url: https://www.datalumos.org/datalumos/project/248626/version/V1/view?path=/datalumos/248626/fcr:versions/V1
     format: DO, SAS, SPS, PDF, ZIP
     status: Finished
     size: 0.0758

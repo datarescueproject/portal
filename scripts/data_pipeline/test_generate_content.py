@@ -1,0 +1,52 @@
+"""Regression tests for resource URLs in generated dataset front matter."""
+
+import unittest
+
+import pandas as pd
+
+from scripts.data_pipeline.generate_content import render_dataset
+
+
+class DownloadURLTest(unittest.TestCase):
+    def test_download_urls(self):
+        row = pd.Series(
+            {
+                "dataset": "Example: data",
+                "dataset_id": 1,
+                "organization": "Unknown",
+                "categories": "[]",
+                "agency": "",
+                "websites": "",
+                "url": "",
+                "notes": "",
+                "last_modified": "",
+                "dataset_source_status": "",
+            }
+        )
+        dataverse = "https://dataverse.harvard.edu/dataset.xhtml?persistentId="
+        urls = [
+            dataverse + "doi:10.7910/DVN/NLIFTL",
+            dataverse + "doi%3A10.7910%2FDVN%2FTQG6RR&version=1.0",
+            "https://doi.org/10.7910/DVN/PNWDRB",
+            "https://example.org/view?path=/project/fcr:versions/V1",
+            "",
+        ]
+        backups = pd.DataFrame(
+            {
+                "dataset": row["dataset"],
+                "dataset_id": 1,
+                "download_location": urls + ["https://example.org/end:"],
+                "metadata_available": "No",
+                "file_type": "",
+                "status": "",
+                "size": "",
+                "download_date": "",
+                "maintainer": "",
+                "notes": "",
+            }
+        )
+        result = render_dataset(row, backups, pd.DataFrame())
+        self.assertIn("\ntitle: Example data\n", result)
+        for url in urls + ['"https://example.org/end:"']:
+            with self.subTest(url=url):
+                self.assertIn(f"\n    url: {url}\n", result)
