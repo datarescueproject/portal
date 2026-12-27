@@ -13,7 +13,7 @@ category:
   - Health & Healthcare 
 resources:
   - id: 714
-    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi10.7910/DVN/NLIFTL
+    url: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NLIFTL
     format: PDF
     status: Finished
     size: 0.004

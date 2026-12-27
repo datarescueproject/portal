@@ -2,6 +2,7 @@
 
 import argparse
 import ast
+import json
 import os
 import re
 import tempfile
@@ -28,6 +29,15 @@ def clean_text(value):
     string = re.sub(r"^-", "", string)
     string = string.rstrip(":")
     return re.sub(r"(?<!http)(?<!https):", "", string)
+
+
+def render_download_url(value):
+    """Keep URL punctuation intact when writing a resource's YAML value."""
+    url = str(value).strip()
+    if not re.fullmatch(r"https?://\S+", url, re.IGNORECASE):
+        return clean_text(value)
+    # A final colon would turn a plain YAML scalar into a mapping key.
+    return json.dumps(url) if url.endswith(":") else url
 
 
 def slugify(value):
@@ -115,7 +125,7 @@ def render_dataset(row, backups, organizations):
         lines.extend(
             [
                 f"  - id: {index}",
-                f"    url: {clean_text(backup['download_location'])}",
+                f"    url: {render_download_url(backup['download_location'])}",
                 f"    format: {clean_text(backup['file_type'])}",
                 f"    status: {clean_text(backup['status'])}",
                 f"    size: {backup['size']}",
