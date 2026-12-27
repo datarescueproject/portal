@@ -4,7 +4,7 @@ import unittest
 
 import pandas as pd
 
-from scripts.data_pipeline.generate_content import render_dataset
+from .generate_content import render_dataset
 
 
 class DownloadURLTest(unittest.TestCase):
@@ -23,6 +23,8 @@ class DownloadURLTest(unittest.TestCase):
                 "dataset_source_status": "",
             }
         )
+        # DOI identifiers and percent-encoded path fragments.
+        # cspell:ignore NLIFTL FDVN FTQG
         dataverse = "https://dataverse.harvard.edu/dataset.xhtml?persistentId="
         urls = [
             dataverse + "doi:10.7910/DVN/NLIFTL",
