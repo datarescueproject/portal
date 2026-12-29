@@ -3,7 +3,7 @@ title: Dataset Surveillance for Avian Influenza Virus in Iceland, 2010 – 2018
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS6171a037d34ea36449a7c876
+data_source: https://data.usgs.gov/datacatalog/data/USGS:6171a037d34ea36449a7c876
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

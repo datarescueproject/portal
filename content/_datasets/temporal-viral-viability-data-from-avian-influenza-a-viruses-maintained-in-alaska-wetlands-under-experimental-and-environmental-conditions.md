@@ -3,7 +3,7 @@ title: Temporal Viral Viability Data from Avian Influenza A Viruses Maintained i
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGSASC402
+data_source: https://data.usgs.gov/datacatalog/data/USGS:ASC402
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

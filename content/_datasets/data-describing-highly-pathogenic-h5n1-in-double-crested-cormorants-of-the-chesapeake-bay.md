@@ -3,7 +3,7 @@ title: Data describing highly pathogenic H5N1 in Double-crested Cormorants of th
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS665de174d34e19fd55a96bf6
+data_source: https://data.usgs.gov/datacatalog/data/USGS:665de174d34e19fd55a96bf6
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

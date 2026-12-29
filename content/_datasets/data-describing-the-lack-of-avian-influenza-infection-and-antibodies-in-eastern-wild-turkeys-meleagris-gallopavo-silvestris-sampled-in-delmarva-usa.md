@@ -3,7 +3,7 @@ title: Data describing the lack of Avian influenza infection and antibodies in E
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS66ffdc54d34e80be174ae7d1
+data_source: https://data.usgs.gov/datacatalog/data/USGS:66ffdc54d34e80be174ae7d1
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

@@ -3,7 +3,7 @@ title: Telemetry data of a Lesser Scaup (Aythya affinis) positive for 2.3.4.4 Hi
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS6228e7f1d34ee0c6b38b884d
+data_source: https://data.usgs.gov/datacatalog/data/USGS:6228e7f1d34ee0c6b38b884d
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

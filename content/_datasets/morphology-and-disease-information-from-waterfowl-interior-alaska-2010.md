@@ -3,7 +3,7 @@ title: Morphology and Disease Information from Waterfowl, Interior Alaska, 2010
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGSASC53
+data_source: https://data.usgs.gov/datacatalog/data/USGS:ASC53
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

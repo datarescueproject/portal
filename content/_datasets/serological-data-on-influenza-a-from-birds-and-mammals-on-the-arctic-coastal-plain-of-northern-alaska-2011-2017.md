@@ -3,7 +3,7 @@ title: Serological Data on Influenza A from Birds and Mammals on the Arctic Coas
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGSASC199
+data_source: https://data.usgs.gov/datacatalog/data/USGS:ASC199
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

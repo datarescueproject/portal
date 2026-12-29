@@ -3,7 +3,7 @@ title: Data showing similar movement ecology between mallards infected and not i
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS64ac0e71d34e70357a28aeb6
+data_source: https://data.usgs.gov/datacatalog/data/USGS:64ac0e71d34e70357a28aeb6
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

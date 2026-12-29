@@ -3,7 +3,7 @@ title: Avian disease screening of translocated sage grouse captured in Montana, 
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS66d72535d34eef5af66ca5ff
+data_source: https://data.usgs.gov/datacatalog/data/USGS:66d72535d34eef5af66ca5ff
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

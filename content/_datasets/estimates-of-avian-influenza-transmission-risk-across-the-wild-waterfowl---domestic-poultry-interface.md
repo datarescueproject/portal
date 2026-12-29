@@ -3,7 +3,7 @@ title: Estimates of avian influenza transmission risk across the wild waterfowl 
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS65775d6ad34e952b22746199
+data_source: https://data.usgs.gov/datacatalog/data/USGS:65775d6ad34e952b22746199
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

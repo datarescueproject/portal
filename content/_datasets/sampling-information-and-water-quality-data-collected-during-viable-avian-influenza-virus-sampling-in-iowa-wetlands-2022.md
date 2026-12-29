@@ -3,7 +3,7 @@ title: Sampling information and water-quality data collected during viable avian
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS6446cc2fd34ee8d4adec6c45
+data_source: https://data.usgs.gov/datacatalog/data/USGS:6446cc2fd34ee8d4adec6c45
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

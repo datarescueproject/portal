@@ -3,7 +3,7 @@ title: Spatial models indicating avian influenza transmission risk at the interf
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS626830b2d34e76103ccfd4f1
+data_source: https://data.usgs.gov/datacatalog/data/USGS:626830b2d34e76103ccfd4f1
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

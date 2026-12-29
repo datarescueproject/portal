@@ -3,7 +3,7 @@ title: Data concerning maintenance and dissemination of avian-origin influenza A
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS61784165d34e4c6b7fe2a4df
+data_source: https://data.usgs.gov/datacatalog/data/USGS:61784165d34e4c6b7fe2a4df
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

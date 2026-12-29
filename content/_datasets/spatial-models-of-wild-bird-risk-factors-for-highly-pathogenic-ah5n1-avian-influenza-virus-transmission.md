@@ -3,7 +3,7 @@ title: Spatial Models of Wild Bird Risk Factors for Highly Pathogenic A(H5N1) Av
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS5fd10f1dd34e30b91239b703
+data_source: https://data.usgs.gov/datacatalog/data/USGS:5fd10f1dd34e30b91239b703
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

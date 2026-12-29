@@ -3,7 +3,7 @@ title: Epidemiologic and diagnostic data from two red foxes (Vulpes vulpes) and 
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS6419f727d34eb496d1d2a0e1
+data_source: https://data.usgs.gov/datacatalog/data/USGS:6419f727d34eb496d1d2a0e1
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

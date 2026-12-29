@@ -3,7 +3,7 @@ title: Timing of occurrence of waterfowl in U.S. counties and Canadian counties,
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS65400e6dd34ee4b6e05bc9ba
+data_source: https://data.usgs.gov/datacatalog/data/USGS:65400e6dd34ee4b6e05bc9ba
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

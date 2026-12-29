@@ -3,7 +3,7 @@ title: North American Breeding Bird Survey Dataset 1966 - 2023
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS66d9ed16d34eef5af66d534b
+data_source: https://data.usgs.gov/datacatalog/data/USGS:66d9ed16d34eef5af66d534b
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

@@ -3,7 +3,7 @@ title: Predicted H5 and H7 subtype Avian Influenza Prevalence for Wild Waterfowl
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS6388d806d34ed907bf78e862
+data_source: https://data.usgs.gov/datacatalog/data/USGS:6388d806d34ed907bf78e862
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

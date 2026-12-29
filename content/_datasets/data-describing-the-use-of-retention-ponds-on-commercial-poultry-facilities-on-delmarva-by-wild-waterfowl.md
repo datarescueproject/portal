@@ -3,7 +3,7 @@ title: Data describing the use of retention ponds on commercial poultry faciliti
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS64d12592d34ef477cf3bfd29
+data_source: https://data.usgs.gov/datacatalog/data/USGS:64d12592d34ef477cf3bfd29
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

@@ -3,7 +3,7 @@ title: Influenza A Virus Data from Migratory Birds, Izembek National Wildlife Re
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGSASC177
+data_source: https://data.usgs.gov/datacatalog/data/USGS:ASC177
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

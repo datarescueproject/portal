@@ -3,7 +3,7 @@ title: Influenza A Antibodies in Pacific (Gavia pacifica), Red-throated (G. stel
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGSASC214
+data_source: https://data.usgs.gov/datacatalog/data/USGS:ASC214
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 
