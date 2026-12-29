@@ -4,10 +4,17 @@ import unittest
 
 import pandas as pd
 
-from .generate_content import render_dataset
+from .generate_content import render_dataset, render_download_url
 
 
 class DownloadURLTest(unittest.TestCase):
+    def test_url_with_spaces_preserves_colons(self):
+        url = (
+            "https://data.usgs.gov/datacatalog/data "
+            "USGS:6769c4a7d34e8399fbb80311"
+        )
+        self.assertEqual(render_download_url(url), f'"{url}"')
+
     def test_download_urls(self):
         row = pd.Series(
             {
