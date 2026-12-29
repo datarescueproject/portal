@@ -3,7 +3,7 @@ title: Weekly estimates of the risk of avian influenza transmission from wild wa
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS62e2c72fd34e394b65364ee4
+data_source: https://data.usgs.gov/datacatalog/data/USGS:62e2c72fd34e394b65364ee4
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

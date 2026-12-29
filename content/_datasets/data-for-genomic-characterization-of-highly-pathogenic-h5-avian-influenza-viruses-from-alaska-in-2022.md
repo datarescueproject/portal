@@ -3,7 +3,7 @@ title: Data for Genomic Characterization of Highly Pathogenic H5 Avian Influenza
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS667058f6d34e2fc9b7e49c18
+data_source: https://data.usgs.gov/datacatalog/data/USGS:667058f6d34e2fc9b7e49c18
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

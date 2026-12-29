@@ -3,7 +3,7 @@ title: Dataset Sero-surveillance for avian influenza exposure in wild birds in I
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS662fb3e5d34ea70bd5f26088
+data_source: https://data.usgs.gov/datacatalog/data/USGS:662fb3e5d34ea70bd5f26088
 description: 
 last_modified: 2025-11-09
 dataset_source_status: 

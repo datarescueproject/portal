@@ -3,7 +3,7 @@ title: Influenza A virus detected from bivalves in waterfowl habitat of the Delm
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS5d697cc3e4b0c4f70cf294de
+data_source: https://data.usgs.gov/datacatalog/data/USGS:5d697cc3e4b0c4f70cf294de
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

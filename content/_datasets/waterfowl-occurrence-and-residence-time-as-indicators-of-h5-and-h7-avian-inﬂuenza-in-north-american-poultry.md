@@ -3,7 +3,7 @@ title: Waterfowl occurrence and residence time as indicators of H5 and H7 avian 
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS5e95d84482ce172707f252ef
+data_source: https://data.usgs.gov/datacatalog/data/USGS:5e95d84482ce172707f252ef
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

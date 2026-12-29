@@ -24,7 +24,10 @@ class DownloadURLTest(unittest.TestCase):
                 "categories": "[]",
                 "agency": "",
                 "websites": "",
-                "url": "",
+                "url": (
+                    "https://data.usgs.gov/datacatalog/data/"
+                    "USGS:6769c4a7d34e8399fbb80311"
+                ),
                 "notes": "",
                 "last_modified": "",
                 "dataset_source_status": "",
@@ -56,6 +59,11 @@ class DownloadURLTest(unittest.TestCase):
         )
         result = render_dataset(row, backups, pd.DataFrame())
         self.assertIn("\ntitle: Example data\n", result)
+        self.assertIn(
+            "\ndata_source: "
+            "https://data.usgs.gov/datacatalog/data/USGS:6769c4a7d34e8399fbb80311\n",
+            result,
+        )
         for url in urls + ['"https://example.org/end:"']:
             with self.subTest(url=url):
                 self.assertIn(f"\n    url: {url}\n", result)

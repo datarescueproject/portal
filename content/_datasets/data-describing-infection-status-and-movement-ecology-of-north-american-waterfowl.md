@@ -3,7 +3,7 @@ title: Data describing infection status and movement ecology of North American w
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS62f54e84d34eacf53973a9de
+data_source: https://data.usgs.gov/datacatalog/data/USGS:62f54e84d34eacf53973a9de
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

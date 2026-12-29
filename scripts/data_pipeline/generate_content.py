@@ -106,7 +106,7 @@ def render_dataset(row, backups, organizations):
         f"organization: {clean_text(organization)}",
         f"agency: {clean_text(row['agency'])}",
         f"websites: {clean_text(row['websites'])}",
-        f"data_source: {clean_text(row['url'])}",
+        f"data_source: {render_download_url(row['url'])}",
         f"description: {clean_text(row['notes'])}",
         f"last_modified: {row['last_modified']}",
         f"dataset_source_status: {clean_text(row['dataset_source_status'])}",

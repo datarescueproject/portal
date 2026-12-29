@@ -3,7 +3,7 @@ title: Avian morbidity and mortality data reported to the Wildlife Health Inform
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS65e25103d34e5855ff4cfb45
+data_source: https://data.usgs.gov/datacatalog/data/USGS:65e25103d34e5855ff4cfb45
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

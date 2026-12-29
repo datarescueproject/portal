@@ -3,7 +3,7 @@ title: Predicted Avian Influenza Prevalence for Wild Waterfowl Species Across th
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS61d87383d34ed79294009f30
+data_source: https://data.usgs.gov/datacatalog/data/USGS:61d87383d34ed79294009f30
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

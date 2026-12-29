@@ -3,7 +3,7 @@ title: Database collating previous laboratory investigations into the pathogenes
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS65eb3b41d34e14033297dbe2
+data_source: https://data.usgs.gov/datacatalog/data/USGS:65eb3b41d34e14033297dbe2
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

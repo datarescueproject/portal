@@ -3,7 +3,7 @@ title: Molecular detection of avian influenza virus from sediment samples in wat
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS59de57ece4b05fe04ccd3997
+data_source: https://data.usgs.gov/datacatalog/data/USGS:59de57ece4b05fe04ccd3997
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

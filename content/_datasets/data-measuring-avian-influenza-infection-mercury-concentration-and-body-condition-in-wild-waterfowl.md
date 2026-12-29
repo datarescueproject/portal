@@ -3,7 +3,7 @@ title: Data measuring avian influenza infection, mercury concentration, and body
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGS6262f2b0d34e85fa62bb60bc
+data_source: https://data.usgs.gov/datacatalog/data/USGS:6262f2b0d34e85fa62bb60bc
 description: 
 last_modified: 2025-06-09
 dataset_source_status: 

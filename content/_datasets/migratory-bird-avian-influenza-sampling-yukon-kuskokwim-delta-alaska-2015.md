@@ -3,7 +3,7 @@ title: Migratory Bird Avian Influenza Sampling; Yukon Kuskokwim Delta, Alaska, 2
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data/USGSASC55
+data_source: https://data.usgs.gov/datacatalog/data/USGS:ASC55
 description: 
 last_modified: 2025-04-29
 dataset_source_status: 
