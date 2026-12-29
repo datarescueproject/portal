@@ -3,7 +3,7 @@ title: Data on Exposure of Wild Mammals Inhabiting Alaska to H5N1 Influenza A Vi
 organization: U.S. Geological Survey
 agency: Department of the Interior
 websites: data.usgs.gov
-data_source: https://data.usgs.gov/datacatalog/data USGS6769c4a7d34e8399fbb80311
+data_source: https://data.usgs.gov/datacatalog/data/USGS6769c4a7d34e8399fbb80311
 description: 
 last_modified: 2025-04-29
 dataset_source_status: 
