@@ -4,9 +4,9 @@ organization: Homeland Infrastructure Foundation-Level Data (HIFLD)
 agency: Department of Homeland Security
 websites: hifld-geoplatform.hub.arcgis.com/
 data_source: hifld-geoplatform.hub.arcgis.com
-description: 
-last_modified: 2026-01-21
-dataset_source_status: 
+description: https://www.datarescueproject.org/hifld-data-saved/
+last_modified: 2026-12-29
+dataset_source_status: tool removed
 metadata_available: No
 metadata_url: 
 category:
