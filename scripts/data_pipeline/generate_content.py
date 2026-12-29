@@ -34,10 +34,10 @@ def clean_text(value):
 def render_download_url(value):
     """Keep URL punctuation intact when writing a resource's YAML value."""
     url = str(value).strip()
-    if not re.fullmatch(r"https?://\S+", url, re.IGNORECASE):
+    if not re.match(r"https?://", url, re.IGNORECASE):
         return clean_text(value)
-    # A final colon would turn a plain YAML scalar into a mapping key.
-    return json.dumps(url) if url.endswith(":") else url
+    # Quote values that could be misread as YAML syntax.
+    return json.dumps(url) if re.search(r"\s", url) or url.endswith(":") else url
 
 
 def slugify(value):
