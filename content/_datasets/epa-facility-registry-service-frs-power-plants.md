@@ -13,10 +13,10 @@ category:
   - Climate & Environment 
 resources:
   - id: 12925
-    url: https://www.datalumos.org/datalumos/project/257847/version/V1/view
+    url: https://www.datalumos.org/datalumos/project/257847/version/V2/view
     format: PDF, ZIP
     status: Finished
-    size: 0.0008
+    size: 0.0015
     download_date: 2026-10-27
     maintainer: DRP, DL
     notes: Files included in project https://www.epa.gov/aboutepa/about-office-information-management-oim, https://www.epa.gov/aboutepa/about-office-information-management-oim, https://www.epa.gov/aboutepa/about-office-information-management-oim, https://www.epa.gov/aboutepa/about-office-information-management-oim, https://edg.epa.gov/data/Public/OEI/FRS/FRS_PowerPlants.zip, https://gispub.epa.gov/arcgis/rest/services/OEI/FRS_PowerPlants/MapServer, https://www.epa.gov/frs/frs-physical-data-model, https://www.epa.gov/frs
