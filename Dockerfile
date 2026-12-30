@@ -17,6 +17,7 @@ WORKDIR /srv/portal
 COPY Gemfile Gemfile.lock package.json package-lock.json requirements.txt ./
 RUN bundle install \
     && pip install --no-cache-dir -r requirements.txt
+RUN npm ci
 
 COPY . .
 RUN npm run build
