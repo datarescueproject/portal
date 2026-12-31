@@ -10,10 +10,11 @@
  *   data-organization="sample-department"
  *   data-category="education"
  */
+import $ from 'jquery'
 import { pick, defaults, filter } from 'lodash'
 
 import TmplDatasetItem from '../templates/dataset-item'
-import { queryByHook, setContent, createDatasetFilters } from '../util'
+import { queryByHook, setContent, createDatasetFilters, createDatasetSearchFilter } from '../util'
 
 export default class {
   constructor (opts) {
@@ -75,12 +76,12 @@ export default class {
     })
 
     // Search datasets listener
-    const searchFunction = this._createSearchFunction(filteredDatasets)
     elements.searchQuery.on('input', (e) => {
       const query = e.currentTarget.value
-      visibleDatasets = searchFunction(query)
+      visibleDatasets = filter(filteredDatasets, createDatasetSearchFilter(query))
       currentPage = 1
       render()
+      $(document).trigger('dataset-search', [query])
     })
 
     render()
@@ -90,19 +91,5 @@ export default class {
     return `<li class="page-item${disabled ? ' disabled' : ''}${active ? ' active' : ''}">
       <button class="page-link" type="button" data-page="${page}"${disabled ? ' disabled' : ''}${active ? ' aria-current="page"' : ''}>${label}</button>
     </li>`
-  }
-
-  // Returns a function that can be used to search an array of datasets
-  // The function returns the filtered array of datasets
-  _createSearchFunction (datasets) {
-    const keys = ['title', 'notes', 'description', 'organization', 'agency']
-    return function (query) {
-      const lowerCaseQuery = query.toLowerCase()
-      return filter(datasets, function (dataset) {
-        return keys.reduce(function (previousValue, key) {
-          return previousValue || (dataset[key] && dataset[key].toLowerCase().indexOf(lowerCaseQuery) !== -1)
-        }, false)
-      })
-    }
   }
 }

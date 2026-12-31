@@ -39,6 +39,16 @@ export function createDatasetFilters (filters) {
   }
 }
 
+export function createDatasetSearchFilter (query) {
+  const lowerCaseQuery = query.toLowerCase()
+  const keys = ['title', 'notes', 'description', 'organization', 'agency']
+  return function (dataset) {
+    return !lowerCaseQuery || keys.some(function (key) {
+      return dataset[key] && dataset[key].toLowerCase().indexOf(lowerCaseQuery) !== -1
+    })
+  }
+}
+
 // Collapses a filter list to only show a few items by default
 // Number of items to show can be specified in [data-show] attribute or passed as param
 export function collapseListGroup (container, show) {
